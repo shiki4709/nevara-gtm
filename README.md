@@ -1,5 +1,7 @@
 # GTM Brain
 
+![Demo](demo.gif)
+
 Your second brain for go-to-market. Watch the people who matter, score their posts, draft replies in your voice, and repurpose content across platforms.
 
 ## What it does
